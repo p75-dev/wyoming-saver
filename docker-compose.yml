@@ -1,0 +1,8 @@
+services:
+  wyoming-saver:
+    build: .
+    ports:
+      - "10601:10601"
+    volumes:
+      - ./recordings:/data/recordings
+    restart: unless-stopped

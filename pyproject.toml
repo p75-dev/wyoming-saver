@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wyoming-saver"
+version = "0.1.0"
+description = "Wyoming STT service that saves audio to WAV files for voice model fine-tuning"
+requires-python = ">=3.8"
+dependencies = [
+    "wyoming>=1.7.2,<1.8",
+]
+
+[project.scripts]
+wyoming-saver = "wyoming_saver.__main__:main"
